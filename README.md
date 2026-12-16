@@ -8,8 +8,8 @@ Turn long stream replays and screen recordings into short 9:16 clips for affilia
 
 Grab the latest Android APK directly:
 
-- Latest Release: [FakeCLiping v1.6.1](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.1)
-- Direct APK Download: [FakeCLiping_v1.6.1.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.1/FakeCLiping_v1.6.1.apk)
+- Latest Release: [FakeCLiping v1.6.2](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.2)
+- Direct APK Download: [FakeCLiping_v1.6.2.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.2/FakeCLiping_v1.6.2.apk)
 
 ---
 
@@ -18,7 +18,7 @@ Grab the latest Android APK directly:
 - Studio Video Editor UI: Top 9:16 interactive preview canvas with horizontal workspace tabs (`Format`, `Framing`, `Shield & FX`, `Clips`).
 - Fast Hardware Render: Uses MediaCodec hardware encoding with automatic fallback, clean color preservation, and finalized container output.
 - Smart Product Zoom: Automatically applies a smooth slow zoom-in on product highlights and color variants.
-- 7 App Themes: Default, Pixel Art, Liquid Glass, Terminal, Hand-Drawn, Manga, and Neo-Brutalism, switchable in Studio Settings.
+- 12 App Themes & Live 3D Studio FX: Default, Glassmorphism, 5 animated anime themes (Naruto x Sasuke, Black Clover: Asta, One Piece: Luffy, Jujutsu Kaisen, Demon Slayer) with moving character backdrops, 3D preview frame, animated sliders, and custom anime fonts, plus Pixel Art, Terminal, Hand-Drawn, Manga, and Neo-Brutalism.
 - Recording Trim: Cut the start and end of a recording with a live preview before processing, per video in batch mode.
 - Network Warning Cut: Automatically scans clips and cuts out frames showing poor network or reconnecting banners.
 - Multi-Account Anti-Duplicate Matrix: Exporting 2–5 clips gives each clip a unique fingerprint (alternating horizontal mirror, frame border, micro-pan, vocal pitch/EQ, and hook order).
@@ -32,7 +32,8 @@ Need a specific past build? All releases are archived below:
 
 | Version | Release Notes | Direct APK Download |
 | :--- | :--- | :--- |
-| v1.6.1 (Latest) | [Release v1.6.1](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.1) | [FakeCLiping_v1.6.1.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.1/FakeCLiping_v1.6.1.apk) |
+| v1.6.2 (Latest) | [Release v1.6.2](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.2) | [FakeCLiping_v1.6.2.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.2/FakeCLiping_v1.6.2.apk) |
+| v1.6.1 | [Release v1.6.1](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.1) | [FakeCLiping_v1.6.1.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.1/FakeCLiping_v1.6.1.apk) |
 | v1.6.0 | [Release v1.6.0](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.6.0) | [FakeCLiping_v1.6.0.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.6.0/FakeCLiping_v1.6.0.apk) |
 | v1.5.0 | [Release v1.5.0](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.5.0) | [FakeCLiping_v1.5.0.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.5.0/FakeCLiping_v1.5.0.apk) |
 | **v1.4.9** | [Release v1.4.9](https://github.com/sdntayza46/AffiliateCliping/releases/tag/v1.4.9) | [DantezCliping_v1.4.9.apk](https://github.com/sdntayza46/AffiliateCliping/releases/download/v1.4.9/DantezCliping_v1.4.9.apk) |
